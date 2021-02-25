@@ -1,5 +1,7 @@
 Welcome to the sandbox wiki!
 
-## <a id="anchortext" />Header text
+<a id="xxx" name="yyy" >hello</a>Header text
 
-<h2 id="other">abc</h2>
+<a href="#xxx" >www</a>
+<a href="#yyy" >ppp</a>
+
