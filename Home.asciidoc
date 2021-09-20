@@ -1,0 +1,25 @@
+Welcome to the sandbox wiki!
+
+https://docs.asciidoctor.org/home/
+
+https://powerman.name/doc/asciidoc
+
+Test CSV
+~~~~~~~~
+
+.CSV data
+[format="csv"]
+[options="header",cols="^,<,<s,<,>m"]
+|===========================
+ID,FName,LName,Address,Phone
+1,Vasya,Pupkin,London,+123
+2,X,Y,"A,B",45678
+|===========================
+
+Test attributes
+~~~~~~~~~~~~~~~
+
+:version: 1.17.4
+https://github.com/nbbrd/sandbox/releases/download/v{version}/hello-nbbrd-{version}-bin.jar
+
+
