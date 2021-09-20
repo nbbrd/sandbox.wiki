@@ -22,4 +22,10 @@ Test attributes
 :version: 1.17.4
 https://github.com/nbbrd/sandbox/releases/download/v{version}/hello-nbbrd-{version}-bin.jar
 
+Test include source code
+~~~~~~~~~~~~~~~~~~~~~~~~
 
+[source,java]
+----
+include::https://github.com/nbbrd/sandbox/blob/develop/sandbox-api/src/main/java/nbbrd/sandbox/SomeService.java[]
+----
